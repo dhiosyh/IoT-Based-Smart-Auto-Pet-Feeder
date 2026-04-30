@@ -1,6 +1,8 @@
 # IoT-Based-Smart-Auto-Pet-Feeder
 A smart domestic solution featuring weight-based dispensing and remote mobile monitoring via the Blynk IoT platform.
 
+**Link Video**: https://drive.google.com/file/d/1LtQPU6bdyPJ80zYJ_NKYVyDiF7OioTjp/view
+
 ## Project Overview
 An automated pet care system designed to solve irregular feeding schedules. The device monitors food weight in real-time and allows owners to trigger feeding remotely through a mobile interface.
 
